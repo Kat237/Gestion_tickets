@@ -17,15 +17,15 @@ public class Ticket {
     private final LocalDateTime occurredAt; // date de l'incident
     private final LocalDateTime openedAt;
 
-    private TicketStatus status;
-    private LocalDateTime closedAt;
-    private LocalDateTime resolvedAt;
+    private final TicketStatus status;
+    private final LocalDateTime closedAt;
+    private final LocalDateTime resolvedAt;
 
-    private String assignedTo;
-    private LocalDateTime assignedAt;
+    private final String assignedTo;
+    private final LocalDateTime assignedAt;
 
-    private LocalDateTime createdAt;
-    private LocalDateTime updatedAt;
+    private final LocalDateTime createdAt;
+    private  LocalDateTime updatedAt;
 
     public Ticket(String id, String title, String description, Priority priority, String requester, String service, LocalDateTime occurredAt, TicketStatus status, LocalDateTime openedAt, LocalDateTime closedAt, LocalDateTime resolvedAt, String assignedTo, LocalDateTime assignedAt, LocalDateTime createdAt, LocalDateTime updatedAt) {
         this.id = id;
@@ -105,7 +105,8 @@ public class Ticket {
         return updatedAt;
     }
 
-    public static Ticket openTicket(String title,
+    public static Ticket openTicket(String id,
+                                    String title,
                                     String description,
                                     Priority priority,
                                     String requester,
@@ -137,7 +138,7 @@ public class Ticket {
         }
 
         return new Ticket(
-                Id,
+                id,
                 title,
                 description,
                 priority == null ? Priority.LOW : priority,
