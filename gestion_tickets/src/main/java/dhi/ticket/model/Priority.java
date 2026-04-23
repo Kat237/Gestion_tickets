@@ -1,4 +1,4 @@
-package dhi.tichet.service;
+package dhi.ticket.model;
 
 public enum Priority {
      LOW,

@@ -1,8 +1,5 @@
 package dhi.ticket.model;
 
-import dhi.tichet.service.Priority;
-import dhi.tichet.service.TicketStatus;
-
 import java.time.LocalDateTime;
 
 public class Ticket {
